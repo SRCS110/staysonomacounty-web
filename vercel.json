@@ -47,6 +47,11 @@
       "source": "/cities/santa-rosa/things-to-see",
       "destination": "/cities/santa-rosa#sights",
       "permanent": true
+    },
+    {
+      "source": "/where-to-stay",
+      "destination": "/cities/santa-rosa/where-to-stay",
+      "permanent": true
     }
   ]
 }
