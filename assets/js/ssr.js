@@ -37,7 +37,7 @@
 
   window.addEventListener('resize', function () {
     var menu = document.getElementById('mobileMenu');
-    if (menu && menu.classList.contains('open') && window.innerWidth > 1080) toggleMobile();
+    if (menu && menu.classList.contains('open') && window.innerWidth > 1320) toggleMobile();
   });
 
   /* DINING FILTER */
@@ -646,7 +646,7 @@
       var nav = document.querySelector('nav');
       var el = document.querySelector('.has-top-banner .site-header') || nav;
       if (!el || reduce) return;
-      var mq = window.matchMedia('(max-width: 1080px)');
+      var mq = window.matchMedia('(max-width: 1320px)');
       var menu = document.getElementById('mobileMenu');
       var last = window.scrollY, ticking = false;
       var root = document.documentElement;

@@ -151,3 +151,11 @@ html.menu-lock, html.menu-lock body { overflow: hidden; height: 100%; }
 .nav-brand img.brand-mark, .footer-brand img.brand-mark { width: auto !important; max-width: none; }
 .footer-grid > * { min-width: 0; }
 .footer-brand { max-width: 100%; }
+
+/* The centred wordmark needs room: use the menu button until the screen is wide enough */
+@media (max-width: 1320px) {
+  .nav-links { display: none !important; }
+  .nav-hamburger { display: flex !important; margin-left: auto; }
+  .nav-brand { left: var(--gutter) !important; transform: translateY(-50%) !important; }
+}
+@media (min-width: 1321px) { .mobile-menu, .mobile-menu.open { display: none !important; } }
