@@ -97,6 +97,16 @@
       "source": "/cities/windsor/things-to-see",
       "destination": "/cities/windsor/attractions",
       "permanent": true
+    },
+    {
+      "source": "/cities/healdsburg/things-to-see",
+      "destination": "/cities/healdsburg/attractions",
+      "permanent": true
+    },
+    {
+      "source": "/cities/sonoma/things-to-see",
+      "destination": "/cities/sonoma/attractions",
+      "permanent": true
     }
   ]
 }
