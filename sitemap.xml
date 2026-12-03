@@ -1,13 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.staysonomacounty.com/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.staysonomacounty.com/towns</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.staysonomacounty.com/wine-country</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.staysonomacounty.com/coast-and-redwoods</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.staysonomacounty.com/plan-your-trip</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.staysonomacounty.com/where-to-stay</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.staysonomacounty.com/contact</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.staysonomacounty.com/privacy</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
-  <url><loc>https://www.staysonomacounty.com/terms</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
-  <url><loc>https://www.staysonomacounty.com/accessibility</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
+  <url><loc>https://www.staysonomacounty.com/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/things-to-see</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/restaurants</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/wineries</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/events</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/things-to-do</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/blog</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/blog/first-weekend-in-sonoma-county</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/blog/michelin-dining-in-sonoma-county</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/blog/sonoma-county-events-by-season</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/blog/easy-redwood-walks</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/blog/a-day-on-the-sonoma-coast</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/blog/sonoma-county-on-a-budget</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/where-to-stay</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/contact</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/privacy</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/terms</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/accessibility</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>
