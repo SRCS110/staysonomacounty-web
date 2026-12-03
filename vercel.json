@@ -87,6 +87,11 @@
       "source": "/cities/petaluma/things-to-see",
       "destination": "/cities/petaluma/attractions",
       "permanent": true
+    },
+    {
+      "source": "/cities/rohnert-park/things-to-see",
+      "destination": "/cities/rohnert-park/attractions",
+      "permanent": true
     }
   ]
 }

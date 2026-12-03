@@ -2,10 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.staysonomacounty.com/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park/dining</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park/things-to-see</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park/events</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/windsor</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/windsor/dining</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/windsor/things-to-see</loc><lastmod>2026-12-02</lastmod></url>
@@ -28,6 +24,11 @@
   <url><loc>https://www.staysonomacounty.com/cities/petaluma/wine</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/petaluma/attractions</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/petaluma/events</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park/dining</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park/wine</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park/attractions</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/rohnert-park/events</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/restaurants</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/wineries</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/events</loc><lastmod>2026-12-02</lastmod></url>

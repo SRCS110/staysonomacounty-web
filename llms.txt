@@ -6,6 +6,7 @@
 - [Cities](https://www.staysonomacounty.com/cities)
 - [Santa Rosa](https://www.staysonomacounty.com/cities/santa-rosa): [dining guide with 24 restaurants](https://www.staysonomacounty.com/cities/santa-rosa/dining), [wineries](https://www.staysonomacounty.com/cities/santa-rosa/wine), [attractions](https://www.staysonomacounty.com/cities/santa-rosa/attractions), [yearly events](https://www.staysonomacounty.com/cities/santa-rosa/events)
 - [Petaluma](https://www.staysonomacounty.com/cities/petaluma): [dining](https://www.staysonomacounty.com/cities/petaluma/dining), [wine](https://www.staysonomacounty.com/cities/petaluma/wine), [attractions](https://www.staysonomacounty.com/cities/petaluma/attractions), [events](https://www.staysonomacounty.com/cities/petaluma/events)
+- [Rohnert Park](https://www.staysonomacounty.com/cities/rohnert-park): [dining](https://www.staysonomacounty.com/cities/rohnert-park/dining), [wine](https://www.staysonomacounty.com/cities/rohnert-park/wine), [attractions](https://www.staysonomacounty.com/cities/rohnert-park/attractions), [events](https://www.staysonomacounty.com/cities/rohnert-park/events)
 - [Restaurants](https://www.staysonomacounty.com/restaurants)
 - [Wineries](https://www.staysonomacounty.com/wineries)
 - [Events](https://www.staysonomacounty.com/events)
