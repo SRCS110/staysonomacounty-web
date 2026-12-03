@@ -40,113 +40,78 @@
   <ul class="nav-links">
     <li>
 <a class="nav-stay-trigger active" href="/cities" aria-haspopup="true">City Guides <svg viewBox="0 0 10 6"><polyline points="1,1 5,5 9,1"/></svg></a>
-<div class="nav-dropdown"><a href="/cities">All cities</a><a href="/cities/santa-rosa">Santa Rosa</a></div>
+<div class="nav-dropdown"><a href="/cities">All cities</a><a href="/cities/santa-rosa">Santa Rosa</a><a href="/cities/petaluma">Petaluma</a><a href="/cities/rohnert-park">Rohnert Park</a><a href="/cities/windsor">Windsor</a><a href="/cities/healdsburg">Healdsburg</a><a href="/cities/sonoma">Sonoma</a></div>
 </li><li><a href="/restaurants">Restaurants</a></li><li><a href="/wineries">Wineries</a></li><li><a href="/events">Events</a></li><li><a href="/things-to-do">Things to Do</a></li><li><a href="/blog">Blog</a></li>
     <li class="nav-cta-item"><a class="nav-cta" href="/where-to-stay">Where to Stay</a></li>
   </ul>
   <button class="nav-hamburger" onclick="toggleMobile()" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
 </nav>
-<div class="mobile-menu" id="mobileMenu"><a href="/">Home</a><a href="/cities">City Guides</a><a href="/cities/santa-rosa" class="mobile-sub">Santa Rosa</a><a href="/restaurants">Restaurants</a><a href="/wineries">Wineries</a><a href="/events">Events</a><a href="/things-to-do">Things to Do</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a class="nav-cta-mobile" href="/where-to-stay">Where to Stay</a></div>
+<div class="mobile-menu" id="mobileMenu"><a href="/">Home</a><a href="/cities">City Guides</a><a href="/cities/santa-rosa" class="mobile-sub">Santa Rosa</a><a href="/cities/petaluma" class="mobile-sub">Petaluma</a><a href="/cities/rohnert-park" class="mobile-sub">Rohnert Park</a><a href="/cities/windsor" class="mobile-sub">Windsor</a><a href="/cities/healdsburg" class="mobile-sub">Healdsburg</a><a href="/cities/sonoma" class="mobile-sub">Sonoma</a><a href="/restaurants">Restaurants</a><a href="/wineries">Wineries</a><a href="/events">Events</a><a href="/things-to-do">Things to Do</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a class="nav-cta-mobile" href="/where-to-stay">Where to Stay</a></div>
 </div>
-<div class="page active" id="page">
+<div class="page active" id="page-city">
 <main id="main">
-<div class="dining-hero">
-  <img class="dining-hero-bg ph" src="/assets/placeholder-hero.svg" alt="Photo coming soon" width="1600" height="900" fetchpriority="high" decoding="async" data-cms="hero-img" data-cms-type="image">
-  <div class="dining-hero-overlay"></div>
-  <div data-cms="hero-label" class="section-label">City Guide</div>
-  <h1 data-cms="hero-title" data-cms-type="rich" class="hero-title" style="font-family:var(--ff-display); font-weight:300; color:var(--ivory); font-size:clamp(2.5rem,6vw,4.8rem);">Santa Rosa</h1>
-  <p data-cms="hero-sub" class="hero-sub" style="margin:1.4rem auto 0;">Sonoma County's biggest city, and the easiest place to start.</p>
-</div><div class="crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/cities">City Guides</a></li><li aria-current="page">Santa Rosa</li></ol></div><nav class="gp-jump" aria-label="Santa Rosa guide"><div class="gp-jump-inner"><a href="/cities/santa-rosa" class="is-active" aria-current="page">Overview</a><a href="/cities/santa-rosa/dining">Dining</a><a href="/cities/santa-rosa/things-to-see">Things to See</a><a href="/cities/santa-rosa/events">Yearly Events</a></div></nav>
-<section class="gp-section" id="overview"><div class="gp-inner gp-intro">
-<div class="gp-intro-copy">
-<div data-cms="intro-eyebrow" class="gp-eyebrow">Sonoma County, California</div>
-<h2 data-cms="intro-title" data-cms-type="rich" class="gp-h2 gp-h2--md">About <em>Santa Rosa</em></h2>
-<p data-cms="intro-body">Santa Rosa is the biggest city in Sonoma County, with about 178,000 people. It sits right in the middle of the county, so it&#x27;s an easy home base. Downtown has good restaurants, craft beer and two historic squares. Parks and hiking trails are only minutes away.</p>
+<div class="hotel-hero">
+<div class="hotel-hero-bg"><img class=" ph" src="/assets/placeholder-hero.svg" alt="Photo coming soon: Santa Rosa" width="1600" height="900" fetchpriority="high" decoding="async" data-cms="hero-img" data-cms-type="image"></div>
+<div class="hotel-hero-overlay"></div>
+<div class="hotel-hero-content">
+<div data-cms="hero-tag" class="hotel-hero-tag">County Seat · Central Sonoma County</div>
+<h1 class="hotel-hero-name">Santa<br><em>Rosa</em><span data-cms="hero-sub" class="hotel-hero-h1sub">City Guide</span></h1>
 </div>
-<aside class="gp-facts" aria-label="Quick facts"><div class="gp-eyebrow">Quick facts</div><dl><div><dt>People live here</dt><dd>About 178,000</dd></div><div><dt>To the county airport</dt><dd>15 min</dd></div><div><dt>North of san francisco</dt><dd>About 1 hour</dd></div><div><dt>To healdsburg, sonoma and the coast</dt><dd>20–45 min</dd></div></dl><p class="gp-facts-note">Drive times are approximate, without traffic.</p></aside>
-</div></section>
-<section class="gp-section gp-band"><div class="gp-inner">
-<header class="gp-head">
-  <div data-cms="explore-eyebrow" class="gp-eyebrow">01 &middot; The guide</div>
-  <h2 data-cms="explore-title" data-cms-type="rich" class="gp-h2">Explore <em>{c["name"]}</em></h2>
-  <div class="gp-divider"></div>
-  
-</header>
-<div class="gp-grid"><article class="gp-card">
-<div class="gp-card-img"><img class="gp-card-photo ph" src="/assets/placeholder.svg" alt="Photo: Dining" width="1200" height="900" loading="lazy" decoding="async" ></div>
-<div class="gp-card-body">
-<h3 class="lp-card-title">Dining</h3>
-<div class="gp-card-meta">Where to eat</div>
-<p>Special nights out, local favorites, cheap eats and breakfast spots in Santa Rosa.</p>
-<a class="gp-text-link" href="/cities/santa-rosa/dining">See dining</a>
 </div>
-</article><article class="gp-card">
-<div class="gp-card-img"><img class="gp-card-photo ph" src="/assets/placeholder.svg" alt="Photo: Things to See" width="1200" height="900" loading="lazy" decoding="async" ></div>
-<div class="gp-card-body">
-<h3 class="lp-card-title">Things to See</h3>
-<div class="gp-card-meta">Sights &amp; activities</div>
-<p>Museums, parks, family fun and the best places to wander.</p>
-<a class="gp-text-link" href="/cities/santa-rosa/things-to-see">See the sights</a>
+<div class="crumbs" role="navigation" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/cities">City Guides</a></li><li aria-current="page">Santa Rosa</li></ol></div>
+<nav class="gp-jump" aria-label="Santa Rosa guide"><div class="gp-jump-inner"><a href="/cities/santa-rosa" class="is-active" aria-current="page">Overview</a><a href="/cities/santa-rosa/dining">Dining</a><a href="/cities/santa-rosa/things-to-see">Things to See</a><a href="/cities/santa-rosa/events">Yearly Events</a></div></nav>
+<div class="section">
+<div class="container">
+<div class="hotel-body">
+<div>
+<div data-cms="lead-label" class="section-label">Welcome to Santa Rosa</div>
+<p data-cms="lead" class="hotel-lead">The county&#x27;s biggest city, with a lively downtown and parks on every side.</p>
+<div class="divider"></div>
+<p data-cms="intro" class="hotel-body-text">Santa Rosa is the biggest city in Sonoma County, with about 178,000 people. It sits right in the middle of the county, so it&#x27;s an easy home base. Downtown has good restaurants, craft beer and two historic squares. Parks and hiking trails are only minutes away.</p>
+<ul class="amenity-list" data-cms="highlights" data-cms-type="list" data-cms-label="highlights"><li>A walkable downtown around Old Courthouse Square</li><li>Historic Railroad Square and the SOFA Arts District</li><li>The Charles M. Schulz Museum and Safari West</li><li>Trails at Annadel, Spring Lake and Howarth Park</li></ul>
+<div style="margin-top:2.5rem;"><a href="/cities/santa-rosa/dining" class="btn btn-slate">Where to Eat in Santa Rosa</a></div>
 </div>
-</article><article class="gp-card">
-<div class="gp-card-img"><img class="gp-card-photo ph" src="/assets/placeholder.svg" alt="Photo: Yearly Events" width="1200" height="900" loading="lazy" decoding="async" ></div>
-<div class="gp-card-body">
-<h3 class="lp-card-title">Yearly Events</h3>
-<div class="gp-card-meta">Through the year</div>
-<p>Parades, markets and festivals, month by month.</p>
-<a class="gp-text-link" href="/cities/santa-rosa/events">See the calendar</a>
+<div class="hotel-sidebar">
+<div class="sidebar-card"><div class="sidebar-card-title">Quick Details</div><p class="sidebar-detail"><strong>About 178,000</strong><br>People live here</p><p class="sidebar-detail" style="margin-top:1rem;"><strong>15 min</strong><br>To the county airport</p><p class="sidebar-detail" style="margin-top:1rem;"><strong>About 1 hour</strong><br>North of San Francisco</p><p class="sidebar-detail" style="margin-top:1rem;"><strong>20–45 min</strong><br>To Healdsburg, Sonoma and the coast</p><a href="https://staysantarosa.com/?utm_source=staysonomacounty&utm_medium=referral" class="sidebar-cta">Stay in Santa Rosa</a></div>
+<div class="sidebar-card"><div class="sidebar-card-title">Neighborhoods</div><p class="sidebar-detail">Downtown &amp; Old Courthouse Square</p><p class="sidebar-detail">Historic Railroad Square</p><p class="sidebar-detail">SOFA Arts District</p><p class="sidebar-detail">Roseland &amp; Sebastopol Road</p><p class="sidebar-detail">East side &amp; Montgomery Village</p></div>
 </div>
-</article></div>
-</div></section>
-<section class="gp-section"><div class="gp-inner">
-<header class="gp-head">
-  <div data-cms="areas-eyebrow" class="gp-eyebrow">02 &middot; Neighborhoods</div>
-  <h2 data-cms="areas-title" data-cms-type="rich" class="gp-h2">Areas <em>worth knowing</em></h2>
-  <div class="gp-divider"></div>
-  <p data-cms="areas-sub" class="gp-sub">A quick lay of the land.</p>
-</header>
-<div class="gp-grid" data-cms="areas" data-cms-type="list" data-cms-label="neighborhoods"><article class="gp-card">
-<div class="gp-card-img"><img class="gp-card-photo ph" src="/assets/placeholder.svg" alt="Photo: Downtown &amp; Old Courthouse Square" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
-<div class="gp-card-body">
-<h3 class="lp-card-title" data-cms-field="name">Downtown &amp; Old Courthouse Square</h3>
-<div class="gp-card-meta" data-cms-field="meta">Neighborhood</div>
-<p data-cms-field="body">The heart of the city. Shops, restaurants and the summer night market all sit around the square.</p>
-
 </div>
-</article><article class="gp-card">
-<div class="gp-card-img"><img class="gp-card-photo ph" src="/assets/placeholder.svg" alt="Photo: Historic Railroad Square" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
-<div class="gp-card-body">
-<h3 class="lp-card-title" data-cms-field="name">Historic Railroad Square</h3>
-<div class="gp-card-meta" data-cms-field="meta">Neighborhood</div>
-<p data-cms-field="body">Old stone buildings, antique shops and cozy restaurants near the train station.</p>
-
+<div style="margin-top:5rem;">
+<div data-cms="guide-label" class="section-label">The Guide</div>
+<h2 data-cms="guide-title" data-cms-type="rich" class="section-title">Explore <em>Santa Rosa</em></h2>
+<div class="room-grid"><a class="room-card reveal" href="/cities/santa-rosa/dining" style="display:block;">
+<div class="room-img"><img class=" ph" src="/assets/placeholder.svg" alt="Photo: Santa Rosa dining" width="1200" height="900" loading="lazy" decoding="async" data-cms="guide-img-0" data-cms-type="image"></div>
+<div class="room-info"><div class="room-name">Dining</div><p class="room-desc">Special nights out, local favorites, cheap eats and breakfast spots.</p><span class="gp-text-link">Explore</span></div>
+</a><a class="room-card reveal" href="/cities/santa-rosa/things-to-see" style="display:block;">
+<div class="room-img"><img class=" ph" src="/assets/placeholder.svg" alt="Photo: Santa Rosa things to see" width="1200" height="900" loading="lazy" decoding="async" data-cms="guide-img-1" data-cms-type="image"></div>
+<div class="room-info"><div class="room-name">Things to See</div><p class="room-desc">Museums, parks, family fun and the best places to wander.</p><span class="gp-text-link">Explore</span></div>
+</a><a class="room-card reveal" href="/cities/santa-rosa/events" style="display:block;">
+<div class="room-img"><img class=" ph" src="/assets/placeholder.svg" alt="Photo: Santa Rosa yearly events" width="1200" height="900" loading="lazy" decoding="async" data-cms="guide-img-2" data-cms-type="image"></div>
+<div class="room-info"><div class="room-name">Yearly Events</div><p class="room-desc">Parades, markets and festivals, month by month.</p><span class="gp-text-link">Explore</span></div>
+</a></div>
 </div>
-</article><article class="gp-card">
-<div class="gp-card-img"><img class="gp-card-photo ph" src="/assets/placeholder.svg" alt="Photo: SOFA Arts District" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
-<div class="gp-card-body">
-<h3 class="lp-card-title" data-cms-field="name">SOFA Arts District</h3>
-<div class="gp-card-meta" data-cms-field="meta">Neighborhood</div>
-<p data-cms-field="body">Short for &quot;South of A Street.&quot; Small galleries, artist studios and a favorite neighborhood restaurant.</p>
-
+<div style="margin-top:5rem;">
+<div data-cms="areas-label" class="section-label">Neighborhoods</div>
+<h2 data-cms="areas-title" data-cms-type="rich" class="section-title">Areas <em>Worth Knowing</em></h2>
+<div class="room-grid" data-cms="areas" data-cms-type="list" data-cms-label="neighborhoods"><div class="room-card reveal">
+<div class="room-img"><img class=" ph" src="/assets/placeholder.svg" alt="Photo: Downtown &amp; Old Courthouse Square" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
+<div class="room-info"><div class="room-name" data-cms-field="name">Downtown &amp; Old Courthouse Square</div><p class="room-desc" data-cms-field="body">The heart of the city. Shops, restaurants and the summer night market all sit around the square.</p></div>
+</div><div class="room-card reveal">
+<div class="room-img"><img class=" ph" src="/assets/placeholder.svg" alt="Photo: Historic Railroad Square" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
+<div class="room-info"><div class="room-name" data-cms-field="name">Historic Railroad Square</div><p class="room-desc" data-cms-field="body">Old stone buildings, antique shops and cozy restaurants near the train station.</p></div>
+</div><div class="room-card reveal">
+<div class="room-img"><img class=" ph" src="/assets/placeholder.svg" alt="Photo: SOFA Arts District" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
+<div class="room-info"><div class="room-name" data-cms-field="name">SOFA Arts District</div><p class="room-desc" data-cms-field="body">Short for &quot;South of A Street.&quot; Small galleries, artist studios and a favorite neighborhood restaurant.</p></div>
+</div><div class="room-card reveal">
+<div class="room-img"><img class=" ph" src="/assets/placeholder.svg" alt="Photo: Roseland &amp; Sebastopol Road" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
+<div class="room-info"><div class="room-name" data-cms-field="name">Roseland &amp; Sebastopol Road</div><p class="room-desc" data-cms-field="body">Taquerias, bakeries and Mitote Food Park, a fun outdoor spot full of food trucks.</p></div>
+</div><div class="room-card reveal">
+<div class="room-img"><img class=" ph" src="/assets/placeholder.svg" alt="Photo: East side &amp; Montgomery Village" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
+<div class="room-info"><div class="room-name" data-cms-field="name">East side &amp; Montgomery Village</div><p class="room-desc" data-cms-field="body">Shady streets, a classic shopping village and quick access to Spring Lake and Howarth Park.</p></div>
+</div></div>
 </div>
-</article><article class="gp-card">
-<div class="gp-card-img"><img class="gp-card-photo ph" src="/assets/placeholder.svg" alt="Photo: Roseland &amp; Sebastopol Road" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
-<div class="gp-card-body">
-<h3 class="lp-card-title" data-cms-field="name">Roseland &amp; Sebastopol Road</h3>
-<div class="gp-card-meta" data-cms-field="meta">Neighborhood</div>
-<p data-cms-field="body">Taquerias, bakeries and Mitote Food Park, a fun outdoor spot full of food trucks.</p>
-
 </div>
-</article><article class="gp-card">
-<div class="gp-card-img"><img class="gp-card-photo ph" src="/assets/placeholder.svg" alt="Photo: East side &amp; Montgomery Village" width="1200" height="900" loading="lazy" decoding="async" data-cms-field="image" data-cms-type="image"></div>
-<div class="gp-card-body">
-<h3 class="lp-card-title" data-cms-field="name">East side &amp; Montgomery Village</h3>
-<div class="gp-card-meta" data-cms-field="meta">Neighborhood</div>
-<p data-cms-field="body">Shady streets, a classic shopping village and quick access to Spring Lake and Howarth Park.</p>
-
 </div>
-</article></div>
-</div></section>
 <div class="cta-banner">
   <h2 data-cms="stay-title">Base Yourself in Santa Rosa</h2>
   <p data-cms="stay-body">Santa Rosa sits right in the middle of the county, so most places are an easy drive. Our sister site, Stay Santa Rosa, can help you plan your stay.</p>
@@ -165,7 +130,7 @@
     </div>
     <div>
       <div class="footer-col-title">City Guides</div>
-      <ul class="footer-links"><li><a href="/cities">All cities</a></li><li><a href="/cities/santa-rosa">Santa Rosa</a></li><li><a href="/cities/santa-rosa/dining">Santa Rosa dining</a></li><li><a href="/cities/santa-rosa/events">Santa Rosa events</a></li></ul>
+      <ul class="footer-links"><li><a href="/cities/santa-rosa">Santa Rosa</a></li><li><a href="/cities/petaluma">Petaluma</a></li><li><a href="/cities/rohnert-park">Rohnert Park</a></li><li><a href="/cities/windsor">Windsor</a></li><li><a href="/cities/healdsburg">Healdsburg</a></li><li><a href="/cities/sonoma">Sonoma</a></li></ul>
     </div>
     <div>
       <div class="footer-col-title">Stay</div>

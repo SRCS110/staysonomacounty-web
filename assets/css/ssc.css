@@ -1,7 +1,7 @@
 /* Stay Sonoma County overrides on top of the Stay Santa Rosa system */
 :root { --field: var(--brand-moss); --field-ink: #FFFFFF; }
 footer { background: var(--brand-moss) !important; }
-.cta-banner { background: var(--brand-char) !important; }
+.cta-banner { background: var(--contrast) !important; }
 .about-section { background: var(--brand-ocean) !important; }
 .blog-hero, .legal-hero { background: var(--brand-moss) !important; }
 
@@ -91,3 +91,17 @@ nav.nav-scrolled .nav-brand, nav.menu-open .nav-brand { color: var(--contrast) !
 .dining-hero img.dining-hero-bg, .hero-gallery img.ph, .stay-panel img.stay-panel-media { position: absolute !important; inset: 0; width: 100% !important; max-width: none !important; height: 100% !important; margin: 0 !important; object-fit: cover; }
 .nav-brand span, .footer-brand span { color: inherit !important; opacity: 1 !important; margin: 0 !important; font-weight: 400 !important; }
 .nav-brand .brand-word .b1 { margin-bottom: .28rem !important; }
+
+/* Choose Your City: six panels in a 3 x 2 grid */
+.stay-split-panels--cities { display: grid; grid-template-columns: repeat(3, 1fr); height: auto; min-height: 0; }
+.stay-split-panels--cities .stay-panel { height: min(62vh, 560px); min-height: 420px; flex: none; }
+.stay-split-panels--cities .stay-panel + .stay-panel { border-left: 0; }
+.stay-split-panels--cities .stay-panel { border-right: 1px solid rgba(255,255,255,0.35); border-bottom: 1px solid rgba(255,255,255,0.35); }
+.stay-split-panels--cities .stay-panel-name { font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.8rem); }
+@media (max-width: 1000px) { .stay-split-panels--cities { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .stay-split-panels--cities { grid-template-columns: 1fr; } .stay-split-panels--cities .stay-panel { min-height: 360px; height: 60svh; } }
+
+/* city page hero + guide cards */
+.hotel-hero-bg img.ph { position: absolute; inset: 0; width: 100% !important; height: 100% !important; max-width: none; object-fit: cover; }
+.room-img img.ph { width: 100%; height: 100%; object-fit: cover; }
+a.room-card:hover .room-name { color: var(--accent-dim); }

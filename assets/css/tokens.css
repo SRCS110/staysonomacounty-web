@@ -28,8 +28,8 @@
   --gap-tight:   1.5rem;
 
   /* ---- Brand colour (from the Stay Santa Rosa logo suite) ---- */
-  --brand-terracotta:     #8C4A2C;  /* swallow mark */
-  --brand-terracotta-ink: #7A3E22;  /* terracotta for small text on light */
+  --brand-terracotta:     #2B201B;  /* swallow mark */
+  --brand-terracotta-ink: #2B201B;  /* terracotta for small text on light */
   --brand-terracotta-lt:  #EEF1EC;  /* terracotta on dark fields */
   --brand-gold:           #2C5975;  /* "Sonoma County Guides" */
   --brand-gold-ink:       #24495F;
@@ -37,7 +37,7 @@
   --brand-night:          #18201A;  /* dark lockup field */
   --brand-cream:          #EEF1EC;
   --brand-moss:           #1F2B21;  /* earthy moss green: footer + colour fields */
-  --brand-char:           #3A2A22;  /* burnt wood */
+  --brand-char:           #1E1714;  /* burnt wood, almost black */
   --brand-ocean:          #1E3A4E;  /* Pacific blue */  /* light lockup field */
 
   /* ---- Colour roles ---- */
@@ -49,7 +49,7 @@
   --contrast:   var(--brand-night);   /* dark fields, primary buttons */
   --contrast-mid: var(--brand-ink);
   --contrast-2: var(--brand-terracotta-ink); /* links, badges */
-  --contrast-2-dim: #6A351D;
+  --contrast-2-dim: #1E1714;
 
   --accent:     var(--brand-terracotta);
   --accent-dim: var(--brand-terracotta-ink);
