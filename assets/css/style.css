@@ -58,7 +58,7 @@ h1 em, h2 em, h3 em { font-style: normal; color: inherit; }
 .nav { position: relative; height: var(--nav-h); display: flex; align-items: center; padding: 0 var(--gutter); border-bottom: 1px solid rgba(255,255,255,.16); color: var(--page); transition: background var(--transition), color var(--transition), border-color var(--transition); }
 .nav-scrolled .nav, .nav-solid .nav, .menu-open .nav { background: var(--page); color: var(--contrast); border-bottom-color: var(--line); }
 .nav-brand { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: .7rem; color: inherit; }
-.brand-mark { width: 38px; height: 38px; flex: none; }
+.brand-mark { height: 50px; width: auto; flex: none; margin-top: -4px; }
 .brand-word { display: flex; flex-direction: column; line-height: 1; font-family: var(--ff-display); text-transform: uppercase; }
 .brand-word .b1 { font-size: .68rem; letter-spacing: .5em; margin-bottom: .28rem; }
 .brand-word .b2 { font-size: 1.32rem; letter-spacing: .14em; white-space: nowrap; }
@@ -224,7 +224,7 @@ h1 em, h2 em, h3 em { font-style: normal; color: inherit; }
 
 .site-footer { background: var(--brand-redwood-dk); color: rgba(255,255,255,.9); padding: var(--space-50) var(--gutter) 2.2rem; }
 .footer-grid { max-width: var(--wide); margin-inline: auto; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 2.5rem; padding-bottom: var(--space-40); border-bottom: 1px solid rgba(255,255,255,.2); }
-.footer-brand { color: var(--page); display: inline-flex; margin-bottom: 1.3rem; }
+.footer-brand { color: var(--page); display: inline-flex; align-items: center; gap: .7rem; margin-bottom: 1.3rem; }
 .footer-grid p { color: rgba(255,255,255,.78); font-size: .92rem; max-width: 380px; }
 .footer-grid h2 { font-family: var(--ff-body); font-size: .74rem; font-weight: 600; letter-spacing: .16em; color: var(--page); margin-bottom: 1.1rem; }
 .footer-grid li { margin-bottom: .6rem; }
