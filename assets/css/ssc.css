@@ -105,3 +105,31 @@ nav.nav-scrolled .nav-brand, nav.menu-open .nav-brand { color: var(--contrast) !
 .hotel-hero-bg img.ph { position: absolute; inset: 0; width: 100% !important; height: 100% !important; max-width: none; object-fit: cover; }
 .room-img img.ph { width: 100%; height: 100%; object-fit: cover; }
 a.room-card:hover .room-name { color: var(--accent-dim); }
+
+/* Colour logo: dark-ground version over the hero/footer, light-ground version on white */
+.brand-mark { height: 46px; width: auto; }
+.nav-brand .mark-on-light, .footer-brand .mark-on-light { display: none; }
+nav.nav-scrolled .nav-brand .mark-on-dark, nav.menu-open .nav-brand .mark-on-dark { display: none; }
+nav.nav-scrolled .nav-brand .mark-on-light, nav.menu-open .nav-brand .mark-on-light { display: block; }
+.footer-brand .brand-mark { height: 64px; }
+
+/* Mobile */
+@media (max-width: 760px) {
+  .ssr-attribution { font-size: .68rem; padding: .4rem var(--gutter); line-height: 1.35; }
+  .brand-mark { height: 38px; }
+  .nav-brand .b2 { font-size: 1.05rem !important; letter-spacing: .14em !important; }
+  .hotel-hero { height: auto !important; min-height: 0 !important; }
+  .hotel-hero-content { position: relative; bottom: auto; padding: calc(var(--nav-h) + 5.5rem) var(--gutter) 2.5rem; }
+  .hotel-hero-name, .hero-title { font-size: clamp(2.1rem, 10vw, 2.8rem); }
+  img.hotel-card-img.ph, img.blog-card-img.ph, .room-img img.ph { height: auto; aspect-ratio: 16 / 10; }
+  .hotel-card .btn, .hotel-card a.btn { width: 100%; justify-content: center; }
+  .slide { width: 86vw; }
+  .slide img.ph { height: auto; aspect-ratio: 16 / 10; }
+  .stay-split-panels--cities .stay-panel { min-height: 300px; }
+  .about-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
+  .hotel-body { grid-template-columns: 1fr !important; gap: 2rem !important; }
+  .mobile-menu .mobile-sub { padding-left: 1rem; border-bottom: 1px solid var(--line); font-size: .78rem; }
+  .gp-jump { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; white-space: nowrap; }
+  .gp-jump::-webkit-scrollbar { display: none; }
+  .footer-grid { gap: 2rem; }
+}
