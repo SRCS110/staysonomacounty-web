@@ -825,3 +825,16 @@
     if (v.paused) { userPaused = false; v.play(); } else { userPaused = true; v.pause(); }
   });
 })();
+
+/* Menu button: bound here because the CSP blocks inline onclick handlers */
+(function () {
+  function bind() {
+    var btn = document.querySelector('.nav-hamburger');
+    if (btn && !btn.dataset.bound) { btn.dataset.bound = '1'; btn.addEventListener('click', function (e) { e.preventDefault(); toggleMobile(); }); }
+    document.addEventListener('keydown', function (e) {
+      var m = document.getElementById('mobileMenu');
+      if (e.key === 'Escape' && m && m.classList.contains('open')) { toggleMobile(); btn && btn.focus(); }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bind); else bind();
+})();
