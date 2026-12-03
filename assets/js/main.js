@@ -116,3 +116,43 @@
   var prefs = document.getElementById('cookiePrefs');
   if (prefs) prefs.addEventListener('click', function () { if (banner && GA_ID) banner.hidden = false; });
 })();
+
+/* carousel: native scroll-snap + prev/next + bar dots */
+(function () {
+  document.querySelectorAll('[data-carousel]').forEach(function (root) {
+    var track = root.querySelector('[data-carousel-track]');
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.slide'));
+    var section = root.closest('section') || document;
+    var prev = section.querySelector('[data-carousel-prev]');
+    var next = section.querySelector('[data-carousel-next]');
+    var dotsWrap = root.querySelector('[data-carousel-dots]');
+    if (!slides.length) return;
+    var dots = slides.map(function () { var d = document.createElement('span'); dotsWrap.appendChild(d); return d; });
+    function current() {
+      var x = track.scrollLeft, best = 0, bestD = Infinity;
+      var pad = parseFloat(getComputedStyle(track).scrollPaddingLeft) || 0;
+      slides.forEach(function (s, i) { var d = Math.abs(s.offsetLeft - track.offsetLeft - pad - x); if (d < bestD) { bestD = d; best = i; } });
+      return best;
+    }
+    function go(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      var pad = parseFloat(getComputedStyle(track).scrollPaddingLeft) || 0;
+      track.scrollTo({ left: Math.max(0, slides[i].offsetLeft - track.offsetLeft - pad), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+    function update() {
+      var i = current();
+      dots.forEach(function (d, j) { d.classList.toggle('on', j === i); });
+      if (prev) prev.disabled = i === 0;
+      if (next) next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+    }
+    if (prev) prev.addEventListener('click', function () { go(current() - 1); });
+    if (next) next.addEventListener('click', function () { go(current() + 1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
+    });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(update, 60); }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+})();
