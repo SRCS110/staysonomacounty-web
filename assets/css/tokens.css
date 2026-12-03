@@ -16,32 +16,35 @@
   --nav-h: 72px;
   --gap-feature: 96px;
 
-  /* Brand */
-  --brand-redwood:     #2E4535;  /* deep forest field */
-  --brand-redwood-dk:  #1F3026;
-  --brand-pinot:       #8A3A40;  /* wine accent */
-  --brand-pinot-ink:   #7A3036;  /* small text on light */
-  --brand-pinot-lt:    #E7B3AA;  /* accent on dark fields */
-  --brand-ochre:       #A47C2E;  /* quiet secondary */
-  --brand-ochre-ink:   #82621F;
-  --brand-ink:         #1F2622;
-  --brand-night:       #161D19;
-  --brand-fog:         #EEF0EA;  /* cool sage fog band */
-  --brand-oat:         #F7F4EE;
+  /* Brand: forest greens, Pacific blues, burnt redwood */
+  --brand-forest:      #2D4A3C;  /* deep forest green: colour bands */
+  --brand-forest-lt:   #5E8571;
+  --brand-ocean:       #1E3A4E;  /* deep Pacific blue: footer */
+  --brand-ocean-ink:   #2C5975;  /* coastal blue text on light */
+  --brand-ocean-lt:    #9EC3D6;  /* blue on dark fields */
+  --brand-ember:       #8C4A2C;  /* burnt redwood accent */
+  --brand-ember-ink:   #7A3E22;  /* small text on light */
+  --brand-ember-lt:    #E3A983;  /* accent on dark fields */
+  --brand-char:        #3A2A22;  /* charred wood */
+  --brand-ink:         #1B2826;
+  --brand-night:       #13201D;
+  --brand-mist:        #E9F0EE;  /* sea-mist band */
+  --brand-sage:        #F3F6F2;
 
   /* Roles */
   --page: #FFFFFF;
-  --base: var(--brand-fog);
-  --base-2: #E2E6DD;
-  --blush: var(--brand-oat);
-  --line: #DCE1D7;
+  --base: var(--brand-mist);
+  --base-2: #D8E4E1;
+  --blush: var(--brand-sage);
+  --line: #D6E0DC;
   --contrast: var(--brand-night);
-  --accent: var(--brand-pinot);
-  --accent-dim: var(--brand-pinot-ink);
+  --accent: var(--brand-ember);
+  --accent-dim: var(--brand-ember-ink);
   --ink: var(--brand-ink);
-  --ink-soft: #55605A;
-  --ink-mute: #7E8781;
-  --field: var(--brand-redwood);
+  --ink-soft: #50605C;
+  --ink-mute: #7A8884;
+  --field: var(--brand-forest);
+  --field-2: var(--brand-ocean);
   --field-ink: #FFFFFF;
 
   /* Type */
