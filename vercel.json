@@ -44,13 +44,48 @@
   ],
   "redirects": [
     {
-      "source": "/cities/santa-rosa/things-to-see",
-      "destination": "/cities/santa-rosa#sights",
+      "source": "/where-to-stay",
+      "destination": "/cities/santa-rosa/where-to-stay",
       "permanent": true
     },
     {
-      "source": "/where-to-stay",
-      "destination": "/cities/santa-rosa/where-to-stay",
+      "source": "/cities/santa-rosa/things-to-see",
+      "destination": "/cities/santa-rosa/attractions",
+      "permanent": true
+    },
+    {
+      "source": "/cities/santa-rosa/outdoors",
+      "destination": "/cities/santa-rosa/attractions",
+      "permanent": true
+    },
+    {
+      "source": "/cities/santa-rosa/outdoors/:slug",
+      "destination": "/cities/santa-rosa/attractions#:slug",
+      "permanent": true
+    },
+    {
+      "source": "/cities/santa-rosa/sights/:slug",
+      "destination": "/cities/santa-rosa/attractions#:slug",
+      "permanent": true
+    },
+    {
+      "source": "/cities/santa-rosa/dining/:slug",
+      "destination": "/cities/santa-rosa/dining#:slug",
+      "permanent": true
+    },
+    {
+      "source": "/cities/santa-rosa/wine/:slug",
+      "destination": "/cities/santa-rosa/wine#:slug",
+      "permanent": true
+    },
+    {
+      "source": "/cities/santa-rosa/events/:slug",
+      "destination": "/cities/santa-rosa/events#:slug",
+      "permanent": true
+    },
+    {
+      "source": "/cities/petaluma/things-to-see",
+      "destination": "/cities/petaluma/attractions",
       "permanent": true
     }
   ]
