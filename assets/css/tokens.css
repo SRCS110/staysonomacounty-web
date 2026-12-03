@@ -17,8 +17,8 @@
   --gap-feature: 96px;
 
   /* Brand: forest greens, Pacific blues, burnt redwood */
-  --brand-forest:      #2D4A3C;  /* deep forest green: colour bands */
-  --brand-forest-lt:   #5E8571;
+  --brand-forest:      #2C3B2D;  /* deep, earthy moss green */
+  --brand-forest-lt:   #55664F;
   --brand-ocean:       #1E3A4E;  /* deep Pacific blue: footer */
   --brand-ocean-ink:   #2C5975;  /* coastal blue text on light */
   --brand-ocean-lt:    #9EC3D6;  /* blue on dark fields */
@@ -43,8 +43,8 @@
   --ink: var(--brand-ink);
   --ink-soft: #50605C;
   --ink-mute: #7A8884;
-  --field: var(--brand-forest);
-  --field-2: var(--brand-ocean);
+  --field: var(--brand-char);
+  --field-2: var(--brand-forest);
   --field-ink: #FFFFFF;
 
   /* Type */
