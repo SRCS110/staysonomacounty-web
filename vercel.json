@@ -40,73 +40,22 @@
           "value": "public, max-age=604800, stale-while-revalidate=86400"
         }
       ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ],
   "redirects": [
     {
-      "source": "/where-to-stay",
-      "destination": "/cities/santa-rosa/where-to-stay",
-      "permanent": true
-    },
-    {
-      "source": "/cities/santa-rosa/things-to-see",
-      "destination": "/cities/santa-rosa/attractions",
-      "permanent": true
-    },
-    {
-      "source": "/cities/santa-rosa/outdoors",
-      "destination": "/cities/santa-rosa/attractions",
-      "permanent": true
-    },
-    {
-      "source": "/cities/santa-rosa/outdoors/:slug",
-      "destination": "/cities/santa-rosa/attractions#:slug",
-      "permanent": true
-    },
-    {
-      "source": "/cities/santa-rosa/sights/:slug",
-      "destination": "/cities/santa-rosa/attractions#:slug",
-      "permanent": true
-    },
-    {
-      "source": "/cities/santa-rosa/dining/:slug",
-      "destination": "/cities/santa-rosa/dining#:slug",
-      "permanent": true
-    },
-    {
-      "source": "/cities/santa-rosa/wine/:slug",
-      "destination": "/cities/santa-rosa/wine#:slug",
-      "permanent": true
-    },
-    {
-      "source": "/cities/santa-rosa/events/:slug",
-      "destination": "/cities/santa-rosa/events#:slug",
-      "permanent": true
-    },
-    {
-      "source": "/cities/petaluma/things-to-see",
-      "destination": "/cities/petaluma/attractions",
-      "permanent": true
-    },
-    {
-      "source": "/cities/rohnert-park/things-to-see",
-      "destination": "/cities/rohnert-park/attractions",
-      "permanent": true
-    },
-    {
-      "source": "/cities/windsor/things-to-see",
-      "destination": "/cities/windsor/attractions",
-      "permanent": true
-    },
-    {
-      "source": "/cities/healdsburg/things-to-see",
-      "destination": "/cities/healdsburg/attractions",
-      "permanent": true
-    },
-    {
-      "source": "/cities/sonoma/things-to-see",
-      "destination": "/cities/sonoma/attractions",
-      "permanent": true
+      "source": "/((?!favicon\\.ico$).+)",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
