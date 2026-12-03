@@ -159,3 +159,12 @@ html.menu-lock, html.menu-lock body { overflow: hidden; height: 100%; }
   .nav-brand { left: var(--gutter) !important; transform: translateY(-50%) !important; }
 }
 @media (min-width: 1321px) { .mobile-menu, .mobile-menu.open { display: none !important; } }
+
+/* Santa Rosa deep guide */
+.sr-h3 { font-family: var(--ff-display); font-weight: 400; text-transform: uppercase; letter-spacing: var(--track-title); font-size: clamp(1.25rem, 1.1rem + .6vw, 1.6rem); color: var(--contrast); margin: 2.8rem 0 1rem; }
+.sr-intro { max-width: 760px; margin: 0 auto; text-align: center; font-size: 1.05rem; line-height: 1.8; color: var(--ink-soft); }
+.room-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+@media (max-width: 1100px) { .room-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+@media (max-width: 640px) { .room-grid--4 { grid-template-columns: 1fr !important; } }
+.hotel-body .gp-faq { margin-top: .5rem; }
+.sidebar-detail a.inline-link { color: var(--contrast); text-decoration: underline; text-underline-offset: 3px; }

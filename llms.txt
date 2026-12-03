@@ -4,7 +4,7 @@
 
 ## Guides
 - [Cities](https://www.staysonomacounty.com/cities)
-- [Santa Rosa](https://www.staysonomacounty.com/cities/santa-rosa): [dining](https://www.staysonomacounty.com/cities/santa-rosa/dining), [things to see](https://www.staysonomacounty.com/cities/santa-rosa/things-to-see), [yearly events](https://www.staysonomacounty.com/cities/santa-rosa/events)
+- [Santa Rosa](https://www.staysonomacounty.com/cities/santa-rosa): [dining guide with 24 restaurants](https://www.staysonomacounty.com/cities/santa-rosa/dining), [wineries](https://www.staysonomacounty.com/cities/santa-rosa/wine), [outdoors](https://www.staysonomacounty.com/cities/santa-rosa/outdoors), [yearly events](https://www.staysonomacounty.com/cities/santa-rosa/events)
 - [Restaurants](https://www.staysonomacounty.com/restaurants)
 - [Wineries](https://www.staysonomacounty.com/wineries)
 - [Events](https://www.staysonomacounty.com/events)

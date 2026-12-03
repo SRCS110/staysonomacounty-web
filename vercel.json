@@ -41,5 +41,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/cities/santa-rosa/things-to-see",
+      "destination": "/cities/santa-rosa#sights",
+      "permanent": true
+    }
   ]
 }

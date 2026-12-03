@@ -2,10 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.staysonomacounty.com/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/things-to-see</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/petaluma</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/petaluma/dining</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/petaluma/things-to-see</loc><lastmod>2026-12-02</lastmod></url>
@@ -26,6 +22,63 @@
   <url><loc>https://www.staysonomacounty.com/cities/sonoma/dining</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/sonoma/things-to-see</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/cities/sonoma/events</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/starks-steak-seafood</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/augies-french</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/ca-bianca</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/bird-and-the-bottle</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/the-spinster-sisters</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/willis-wine-bar</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/the-goose-and-fern</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/loro-di-napoli</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/el-coqui</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/rosso-pizzeria</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/hang-ah-dim-sum</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/russian-river-brewing</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/acme-burger</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/superburger</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/mitote-food-park</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/delicias-elenita</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/pupuseria-salvadorena</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/mombos-pizza</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/macs-deli</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/hanks-creekside</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/dierks-parkside-cafe</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/jeffreys-hillside-cafe</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/marla-bakery</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining/goguette-bread</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine/balletto-vineyards</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine/deloach-vineyards</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine/martin-ray-winery</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine/hook-and-ladder-winery</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine/kendall-jackson-wine-estate</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine/paradise-ridge-winery</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine/matanzas-creek-winery</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine/st-francis-winery</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/outdoors/trione-annadel-state-park</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/outdoors/hood-mountain-regional-park</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/outdoors/spring-lake-regional-park</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/outdoors/howarth-park</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/outdoors/safari-west</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/outdoors/joe-rodota-trail</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/outdoors/santa-rosa-creek-trail</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/sights/charles-m-schulz-museum</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/sights/luther-burbank-home-gardens</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/sights/pacific-coast-air-museum</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/sights/historic-railroad-square</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/sights/old-courthouse-square</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events/pliny-the-younger</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events/wednesday-night-market</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events/sonoma-county-fair</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events/santa-rosa-marathon</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events/sonoma-county-harvest-fair</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events/winter-lights</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events/burbank-holiday-open-house</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events/luther-burbank-rose-parade</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/dining</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/wine</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/outdoors</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa/events</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.staysonomacounty.com/cities/santa-rosa</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/restaurants</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/wineries</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.staysonomacounty.com/events</loc><lastmod>2026-12-02</lastmod></url>
