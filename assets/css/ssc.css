@@ -168,3 +168,5 @@ html.menu-lock, html.menu-lock body { overflow: hidden; height: 100%; }
 @media (max-width: 640px) { .room-grid--4 { grid-template-columns: 1fr !important; } }
 .hotel-body .gp-faq { margin-top: .5rem; }
 .sidebar-detail a.inline-link { color: var(--contrast); text-decoration: underline; text-underline-offset: 3px; }
+.crumbs ol { flex-wrap: wrap; row-gap: .35rem; }
+.crumbs li { min-width: 0; }
