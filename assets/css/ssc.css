@@ -133,3 +133,21 @@ nav.nav-scrolled .nav-brand .mark-on-light, nav.menu-open .nav-brand .mark-on-li
   .gp-jump::-webkit-scrollbar { display: none; }
   .footer-grid { gap: 2rem; }
 }
+
+/* Keep everything inside the phone screen (incl. older iOS Safari) */
+html, body { max-width: 100%; overflow-x: hidden; }
+@supports (overflow: clip) { html, body { overflow-x: clip; } }
+img, svg, video, iframe { max-width: 100%; }
+
+/* Mobile menu: sits under the full header, scrolls on its own, page locked behind it */
+.mobile-menu { top: var(--menu-top, var(--nav-h)); max-height: calc(100dvh - var(--menu-top, var(--nav-h))); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+html.menu-lock, html.menu-lock body { overflow: hidden; height: 100%; }
+
+/* Form: never wider than the screen */
+.ssc-form { position: relative; width: 100%; max-width: 100%; }
+.ssc-form > *, .ssc-form label { min-width: 0; }
+.ssc-form input, .ssc-form select, .ssc-form textarea { width: 100%; max-width: 100%; min-width: 0; font-size: 16px; box-sizing: border-box; }
+.ssc-form .hp { position: absolute !important; left: 0; top: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); opacity: 0; pointer-events: none; }
+.nav-brand img.brand-mark, .footer-brand img.brand-mark { width: auto !important; max-width: none; }
+.footer-grid > * { min-width: 0; }
+.footer-brand { max-width: 100%; }

@@ -24,12 +24,21 @@
 
   /* MOBILE MENU */
   function toggleMobile() {
-    var open = document.getElementById('mobileMenu').classList.toggle('open');
+    var menu = document.getElementById('mobileMenu');
+    var hdr = document.querySelector('.site-header') || document.querySelector('nav');
+    if (hdr) menu.style.setProperty('--menu-top', Math.max(0, hdr.getBoundingClientRect().bottom) + 'px');
+    var open = menu.classList.toggle('open');
+    document.documentElement.classList.toggle('menu-lock', open);
     var bar = document.querySelector('nav');
     if (bar) bar.classList.toggle('menu-open', open);
     var btn = document.querySelector('.nav-hamburger');
     if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
+
+  window.addEventListener('resize', function () {
+    var menu = document.getElementById('mobileMenu');
+    if (menu && menu.classList.contains('open') && window.innerWidth > 1080) toggleMobile();
+  });
 
   /* DINING FILTER */
   function filterDining(cat, btn) {
